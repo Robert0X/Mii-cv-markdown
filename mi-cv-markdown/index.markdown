@@ -1,4 +1,7 @@
 # José Roberto García Correa
+![ICPC MEXICO FINALS](img/foto_de_perfil.jpeg)
+
+### Foto del ICPC Mexico Finals
 
 ## Perfil profesional
 Estudiante de Ingeniería en Sistemas Computacionales con sólida formación en programación competitiva y desarrollo de software. Experiencia en desarrollo FullStack y pasión por la enseñanza de la programación. Enfocado en la resolución de problemas mediante algoritmos eficientes y estructuras de datos optimizadas.

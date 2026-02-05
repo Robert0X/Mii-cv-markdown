@@ -22,7 +22,7 @@
 
 **Período:** Marzo 2022 – Diciembre 2023
 
-**Repositorio:** [Ver proyecto](https://github.com/Robert0X/gapc-c120-training)
+**Repositorio:** [Ver proyecto](https://github.com/Robert0X/gapc-c120-training) (Todavia no subo el repo jejej)
 
 ---
 
@@ -33,13 +33,9 @@
 
 **Competencias:** Olimpiada Michoacana de Informática (OMICH), Coding CUP 2022 (3er lugar)
 
-**Repositorio:** [Ver proyecto](https://github.com/Robert0X/competitive-programming)
+**Repositorio:** [Ver proyecto](https://github.com/Robert0X/competitive-programming) (Igual, todavia no lo sube jeje)
 
 ---
 
-### Otros proyectos en desarrollo
-- Sistema de gestión académica con TypeScript
-- Aplicaciones móviles con enfoque en gestión de datos
-- Desarrollo de software con programación estructurada
 
 ⬅️ [Volver al currículum](index.md)
