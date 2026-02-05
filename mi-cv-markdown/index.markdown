@@ -1,6 +1,5 @@
 # José Roberto García Correa
 ![ICPC MEXICO FINALS](img/foto_de_perfil.jpeg)
-
 ### Foto del ICPC Mexico Finals
 
 ## Perfil profesional
